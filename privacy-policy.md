@@ -1,201 +1,85 @@
 # Privacy Policy – Sunrise Waiter
 
-**Effective Date: August 28, 2026**
+**Effective date:** August 28, 2026 · **Last updated:** December 15, 2026
 
-Sunrise Waiter ("we", "our", or "the App") respects the privacy of its users and is committed to protecting personal information and ensuring that data is handled securely and responsibly.
+Sunrise Resorts & Cruises ("Sunrise", "we") operates the **Sunrise Waiter** app (the "App"). This policy explains what information the App processes and how we protect it. It applies to both types of users:
 
-This Privacy Policy explains how information is collected, used, stored, and protected when authorized users access or use the Sunrise Waiter mobile application.
+- **Staff:** restaurant, bar and room-service employees of Sunrise hotels who sign in with an account provided by Sunrise.
+- **Hotel guests:** guests of a Sunrise hotel who use the App's guest mode to explore the hotel's restaurants and menus.
 
-## 1. About Sunrise Waiter
+## 1. Hotel Guests
 
-Sunrise Waiter is a restaurant and hospitality management application designed for authorized staff members.
+In guest mode, a guest selects their hotel and confirms their stay with their **room number** and **departure date**. They can then browse the hotel's restaurants and menus, and prepare their order to show to a waiter, who places it.
 
-The application allows restaurant employees and waiters to manage operational activities such as:
+- The room number is checked against the hotel's reservation system only to confirm the stay.
+- The departure date is compared on the device and is not sent to our servers.
+- Guests do not create an account and are not asked for their name, email or phone number.
+- Nothing entered in guest mode is saved on the device. It is cleared when the guest leaves the screen or closes the App.
 
-* Managing restaurant tables.
-* Creating and managing guest orders.
-* Browsing menu items.
-* Adding or updating items within orders.
-* Adding notes and special requests.
-* Monitoring active orders and their status.
-* Accessing restaurant-related operational information.
+## 2. Staff
 
-Sunrise Waiter is intended primarily for authorized business and hospitality staff.
+**What we collect:**
 
-## 2. Information We May Collect
+- **Account information:** username, password, full name, user ID, assigned hotels and outlets, and a session token.
+- **Order information:** outlet, table, room, items, quantities, notes, options, discounts, totals, status, timestamps and the staff member who handled the order.
+- **Guest details for room charges:** when a staff member enters a room number, the App retrieves the guest's name, reservation number, stay dates and number of guests. These are used only to link the order to the correct guest and room.
 
-Depending on the features enabled by the organization using Sunrise Waiter, the App may collect or process the following types of information.
+**On the device:** sign-in details and the current order are stored locally on the device. The order is cleared when it is completed, and all sign-in data is removed when the staff member signs out.
 
-### Account Information
+**Account deletion:** staff accounts are created and managed by Sunrise as the employer. To close an account or request deletion of personal information, contact your hotel's IT department or write to us (Section 7).
 
-To provide authorized access to the application, we may process information such as:
+## 3. How We Use Information
 
-* Username.
-* Employee or staff identifier.
-* User role.
-* Organization or restaurant information.
-* Authentication credentials or authentication tokens.
+We use information only to:
 
-Authentication information is used only to verify authorized access to the application and its services.
+- run the App and authenticate staff;
+- take, print, charge and close orders;
+- confirm guest stays;
+- keep our systems secure;
+- meet our accounting and legal obligations.
 
-## 3. Restaurant and Order Information
+We do **not** sell personal information or use it for advertising.
 
-While using Sunrise Waiter, users may create or access operational information including:
+## 4. What the App Does Not Do
 
-* Table information.
-* Restaurant or outlet information.
-* Menu items.
-* Order details.
-* Item quantities.
-* Order status.
-* Special order notes or requests.
-* Date and time of operational activities.
+- No advertising, and no tracking across other apps or websites.
+- No third-party analytics or crash-reporting tools.
+- No access to location, camera, microphone, photos or contacts. The only permission the App uses is internet access.
+- No collection of payment card information.
 
-This information is processed to provide the restaurant management and order-management functionality of the App.
+## 5. Sharing and Security
 
-## 4. Device and Technical Information
+**Sharing:** information is shared only with:
 
-The App may automatically process limited technical information necessary for application operation, security, troubleshooting, and performance.
+- authorized Sunrise staff and IT personnel;
+- our ordering and hotel reservation systems;
+- hosting providers acting on our behalf;
+- authorities, when required by law.
 
-This may include:
+**Security:** all communication between the App and our servers is encrypted (HTTPS). Access is limited by individual staff accounts and permissions. No system is completely secure, but we take reasonable measures to protect information.
 
-* Device type.
-* Operating system version.
-* Application version.
-* Device or application identifiers.
-* Network information.
-* Error logs.
-* Diagnostic and performance information.
+## 6. Retention and Your Rights
 
-This information may be used to maintain application stability, detect technical problems, improve performance, and protect the App from unauthorized access.
+**Retention:**
 
-## 5. How We Use Information
+- Order records are kept as long as needed for hotel operations and legal or accounting requirements.
+- Staff account data is kept while the account is active.
+- Our servers keep standard request logs (such as time and IP address) for a limited period, for security purposes.
 
-Information processed through Sunrise Waiter may be used for the following purposes:
+**Your rights:** depending on applicable law, you may request access to, correction of or deletion of your personal information, or object to its processing. Where applicable, this includes Egypt's Personal Data Protection Law (No. 151 of 2020) and the EU GDPR.
 
-* Providing access to the Sunrise Waiter platform.
-* Authenticating authorized employees.
-* Creating and managing restaurant orders.
-* Managing tables and restaurant operations.
-* Displaying menu and operational information.
-* Synchronizing information with the organization's systems.
-* Maintaining application functionality and performance.
-* Troubleshooting technical problems.
-* Improving application reliability.
-* Preventing unauthorized or fraudulent access.
-* Maintaining the security of the application and its users.
+**Children:** the App is not intended for children, and we do not knowingly collect their information.
 
-We do not use information collected through Sunrise Waiter for unrelated advertising purposes.
+**Changes:** we may update this policy, and the latest version will always be published on this page.
 
-## 6. Data Sharing
+## 7. Contact Us
 
-We do not sell users' personal information.
+**Company:** Sunrise Resorts & Cruises
 
-Information may be shared only when necessary to operate the application or provide its services.
+**Application:** Sunrise Waiter
 
-Information may be accessible to:
+**Email:** srmobileapp@gmail.com
 
-* The organization that provides the user's Sunrise Waiter account.
-* Authorized restaurant managers or administrators.
-* Authorized technical personnel responsible for maintaining the Sunrise platform.
-* Technology or infrastructure service providers when required to operate the application.
+**Phone:** +20 122 934 1212
 
-Any third-party service providers that process information on our behalf are expected to process such information only for the required service and according to applicable privacy and security requirements.
-
-## 7. Data Security
-
-We take reasonable technical and organizational measures to protect information processed through Sunrise Waiter.
-
-These measures may include:
-
-* Secure authentication mechanisms.
-* Access controls based on user permissions.
-* Secure communication between the application and backend services.
-* Restricted access to operational systems.
-* Security monitoring and technical safeguards.
-
-Although reasonable security measures are implemented, no electronic transmission or digital storage system can be guaranteed to be completely secure.
-
-## 8. Data Retention
-
-Information is retained only for as long as necessary to provide the Sunrise Waiter service, meet operational requirements, maintain business records, comply with applicable legal requirements, and protect the security of the platform.
-
-Retention periods may depend on the policies of the organization providing the user's Sunrise Waiter account.
-
-When information is no longer required, it may be deleted, anonymized, or securely removed according to applicable retention policies.
-
-## 9. Account and Data Deletion
-
-Sunrise Waiter accounts are generally created and managed by the organization or employer authorized to use the Sunrise platform.
-
-Users who wish to request deletion of their account or associated personal information should contact their organization administrator or contact us using the information provided in the Contact Us section of this Privacy Policy.
-
-Where applicable, account deletion requests will be processed according to legal, contractual, security, and operational requirements.
-
-Certain information may need to be retained when required by law or where necessary for legitimate business, security, accounting, or operational purposes.
-
-## 10. Permissions
-
-Sunrise Waiter may request device permissions only when necessary to provide a specific application feature.
-
-Permissions will be used only for the purpose for which access was requested.
-
-If additional permissions or features are introduced in future versions of the App, this Privacy Policy may be updated accordingly.
-
-## 11. Children's Privacy
-
-Sunrise Waiter is a professional business application designed for restaurant and hospitality staff.
-
-The App is not intended for children and is not designed to knowingly collect personal information from children.
-
-## 12. International Data Processing
-
-Depending on the infrastructure used by the organization, information may be processed or stored in locations outside the user's country.
-
-Where applicable, appropriate measures will be taken to protect information according to relevant privacy and data protection requirements.
-
-## 13. Third-Party Services
-
-Sunrise Waiter may rely on third-party technology providers for services such as hosting, infrastructure, application monitoring, authentication, or notifications.
-
-Where third-party services process user information, their handling of data may also be governed by their respective privacy policies and applicable agreements.
-
-The specific third-party services used by the application may change as the platform evolves.
-
-## 14. Changes to This Privacy Policy
-
-We may update this Privacy Policy when application functionality, legal requirements, security practices, or data-processing activities change.
-
-Any updates will be published on this Privacy Policy page.
-
-The effective date displayed at the top of this document will indicate when the latest version became effective.
-
-Users are encouraged to review this Privacy Policy periodically.
-
-## 15. Your Privacy Rights
-
-Depending on applicable laws and regulations, users may have rights relating to their personal information, including the right to:
-
-* Request access to personal information.
-* Request correction of inaccurate information.
-* Request deletion of personal information.
-* Request information about how personal data is processed.
-* Raise questions or concerns regarding privacy practices.
-
-Requests can be submitted through the contact information below.
-
-## 16. Contact Us
-
-If you have questions, concerns, or requests regarding this Privacy Policy or the handling of personal information in Sunrise Waiter, please contact:
-
-**Developer / Company: Sunrise Resorts & Cruises
-
-**Application: Sunrise Waiter
-
-**Email: srmobileapp@gmail.com
-
-**Phone: 01229341212
-
-**Website: https://www.sunrise-resorts.com
-
-By using Sunrise Waiter, authorized users acknowledge that they have read and understood this Privacy Policy.
+**Website:** [www.sunrise-resorts.com](https://www.sunrise-resorts.com)
