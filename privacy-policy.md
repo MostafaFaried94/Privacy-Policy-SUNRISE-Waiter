@@ -1,4 +1,4 @@
-[# Privacy Policy – Sunrise Waiter
+# Privacy Policy – Sunrise Waiter
 
 **Effective date:** August 28, 2026 · **Last updated:** December 15, 2026
 
@@ -18,11 +18,12 @@ In guest mode, a guest selects their hotel and confirms their stay with their **
 
 ## 2. Staff
 
-**What we collect:**
+The App does not ask staff for any personal information. Staff accounts are created by Sunrise as the employer, and staff sign in with the username and password provided to them.
 
-- **Account information:** username, password, full name, user ID, assigned hotels and outlets, and a session token.
-- **Order information:** outlet, table, room, items, quantities, notes, options, discounts, totals, status, timestamps and the staff member who handled the order.
-- **Guest details for room charges:** when a staff member enters a room number, the App retrieves the guest's name, reservation number, stay dates and number of guests. These are used only to link the order to the correct guest and room.
+The App works as a front end to Sunrise's internal ordering system:
+
+- **Orders:** orders entered by staff (items, quantities, notes, table or room) are sent to that system so the restaurant can prepare, print, charge and close them, as part of normal hotel operations.
+- **Guest details for room charges:** when a staff member enters a room number, the App looks up the in-house guest in the hotel's reservation system only to link the order to the correct room.
 
 **On the device:** sign-in details and the current order are stored locally on the device. The order is cleared when it is completed, and all sign-in data is removed when the staff member signs out.
 
@@ -83,4 +84,3 @@ We do **not** sell personal information or use it for advertising.
 **Phone:** +20 122 934 1212
 
 **Website:** [www.sunrise-resorts.com](https://www.sunrise-resorts.com)
-](https://github.com/MostafaFaried94/Privacy-Policy-SUNRISE-Waiter/edit/main/privacy-policy.md)
