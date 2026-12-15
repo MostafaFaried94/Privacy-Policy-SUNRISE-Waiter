@@ -1,4 +1,4 @@
-# Privacy Policy – Sunrise Waiter
+[# Privacy Policy – Sunrise Waiter
 
 **Effective date:** August 28, 2026 · **Last updated:** December 15, 2026
 
@@ -83,3 +83,4 @@ We do **not** sell personal information or use it for advertising.
 **Phone:** +20 122 934 1212
 
 **Website:** [www.sunrise-resorts.com](https://www.sunrise-resorts.com)
+](https://github.com/MostafaFaried94/Privacy-Policy-SUNRISE-Waiter/edit/main/privacy-policy.md)
